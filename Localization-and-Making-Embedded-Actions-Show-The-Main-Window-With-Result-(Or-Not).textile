@@ -1,0 +1,71 @@
+Introduction
+
+In Quicksilver embedded actions refer to certain actions which already come with Quicksilver. 
+The bundle which mostly defines those is called the *CoreSupport* and there's a plugin inside 
+Quicksilver.app/PlugIns with that name (plus the obligatory .qsplugin extension).
+
+Within that bundle there is a property list called @QSCorePlugIn-Info.plist@.
+
+If you look inside this property list for a key called @QSActions@ you can see that it is a
+dictionary which in turn contains a multitude of action dictionaries. The action dictionary of
+an action is used as preferences store. Amongst other settings you can find the @name@ 
+of an action and if it @displaysResult@ (set to 1 and the action will show the main window
+with the result of a command). 
+
+For example you could set the @displaysResult@ of the @FileCopyToAction@ or the @FileMoveToAction@
+to 1 so that after a copy or move you have the file from the new location open up in Quicksilver's
+Main window.
+
+By the way, those multiple action dicts in  @QSCorePlugIn-Info.plist@ are representative of what
+an action dict normally looks like (e.g. what keys it has etc.).
+
+Localizing Actions
+
+There are three places that get searched for localized names, titles, etc - in preferential Order:
+
+The action bundle's Info.plist (@name@).
+A localized file called @QSAction.name.strings@.
+Stuff from Localizable.strings
+
+This means that you can work on all these action specific settings and have them look and react
+exactly like you want them to. It even works with plugins!
+
+To do that
+
+1. Create an empty strings file and name it exactly like this: *QSAction.name.strings*. 
+
+Make the strings file a text.xml.plist file. This just means you switch the file type in Xcode to that type via the Get Info dialog and you need to add the minimum XML structure needed for any App to recognize it as such. 
+
+This minimum structure is reprinted here.
+
+<pre>
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" 
+"http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+    <dict>
+    </dict>
+</plist>
+</pre>
+
+2. Make the new file localizable and add your target langauges through Xcode's Make Localizable feature (right-click and Get Info).
+
+3. Copy each @name@ entry from each of the actions defined in the QSActions dictionary to your strings file. You want to have the following structure:
+
+<pre>
+<key>NameOfActionYouCopiedNameFrom<key>
+<string>The Translation<string>
+</pre>
+
+For example, for the German translation of the @Move To...@ action the entry would read:
+
+<pre>
+<key>FileMoveToAction<key>
+<string>Bewegen Nach...<string>
+</pre>
+
+This goes between the <dict></dict> of the XML structure earlier.
+
+4. Delete the original @name@ entry as it takes precedence over any of the *QSAction.name.strings* files. 
+
+If done correctly you should now be able to localize a lot of stuff you thought you couldn't touch. 
