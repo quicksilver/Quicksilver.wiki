@@ -53,18 +53,18 @@ This minimum structure is reprinted here.
 3. Copy each @name@ entry from each of the actions defined in the QSActions dictionary to your strings file. You want to have the following structure:
 
 <pre>
-<key>NameOfActionYouCopiedNameFrom<key>
-<string>The Translation<string>
+<key>NameOfActionYouCopiedNameFrom</key>
+<string>The Translation</string>
 </pre>
 
 For example, for the German translation of the @Move To...@ action the entry would read:
 
 <pre>
-<key>FileMoveToAction<key>
-<string>Bewegen Nach...<string>
+<key>FileMoveToAction</key>
+<string>Bewegen Nach...</string>
 </pre>
 
-This goes between the <dict></dict> of the XML structure earlier.
+This goes between the @<dict></dict>@ of the XML structure earlier.
 
 4. Delete the original @name@ entry as it takes precedence over any of the *QSAction.name.strings* files. 
 
