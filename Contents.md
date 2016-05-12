@@ -1,21 +1,19 @@
-# Quicksilver Manual Table of Contents
-
 - [[How to Read This Manual|How-to-Read-This-Manual]]
 
-## Part I - Introduction
+## Introduction
 
 - [[Introduction|Introduction]]
 - [[Concepts and Terminology|Concepts-and-Terminology]]
 - [[Installation|Installation]]
 - [[Invoking Quicksilver|Invoking-Quicksilver]]
 
-## Part II - Configuration
+## Configuration
 
 - [[Configuration|Configuration]]
 - [[Triggers|Triggers]]
 - [[Using the Mouse|Using-the-Mouse]]
 
-## Part III - Features
+## Features
 
 - [[Files and Folders|Files and Folders]]
 - [[Applications and Processes|Applications-and-Processes]]
@@ -32,7 +30,7 @@
 - [[System|System]]
 - [[Development|Development]]
 
-## Part IV - Appendix
+## Appendix
 
 - [[FAQ|FAQ]]
 - [[Troubleshooting|Troubleshooting]]
