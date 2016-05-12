@@ -1,4 +1,3 @@
-
 # Quicksilver Manual Table of Contents
 
 - [[How to Read This Manual|How-to-Read-This-Manual]]
@@ -18,7 +17,7 @@
 
 ## Part III - Features
 
-[[- ]]Files and Folders|]]Files and Folders]]
+- [[Files and Folders|Files and Folders]]
 - [[Applications and Processes|Applications-and-Processes]]
 - [[iTunes|iTunes]]
 - [[Contacts|Contacts]]
