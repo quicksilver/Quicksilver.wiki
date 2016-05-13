@@ -1,7 +1,17 @@
-- [[How to Read This Manual|How-to-Read-This-Manual]]
+<br>
+
+> Quicksilver is a powerful interface for your Mac, letting you perform countless actions entirely with the keyboard.
+<br>
+<br>
+**[Download Quicksilver](https://qsapp.com/download.php)**
+
+<br>
+
+[Full Quicksilver Wiki](http://qsapp.com/wiki) (outdated, but still useful)
 
 ## Introduction
 
+- [[How to Read This Manual|How-to-Read-This-Manual]]
 - [[Working with Quicksilver|Working with Quicksilver]]
 - [[Concepts and Terminology|Concepts-and-Terminology]]
 - [[Installation|Installation]]
