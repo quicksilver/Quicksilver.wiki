@@ -2,7 +2,7 @@
 
 ## Introduction
 
-- [[Introduction|Introduction]]
+- [[Working with Quicksilver|Working-with-Quicksilver]]
 - [[Concepts and Terminology|Concepts-and-Terminology]]
 - [[Installation|Installation]]
 - [[Invoking Quicksilver|Invoking-Quicksilver]]
