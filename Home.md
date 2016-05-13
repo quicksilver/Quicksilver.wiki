@@ -25,7 +25,7 @@
 
 ## III - Features
 
-- [[Files and Folders|Files and Folders]]
+- [[Files and Folders|Files-and-Folders]]
 - [[Applications and Processes|Applications-and-Processes]]
 - [[iTunes|iTunes]]
 - [[Contacts|Contacts]]
