@@ -1,6 +1,6 @@
 <br>
 
-> Quicksilver is a powerful interface for your Mac, letting you perform countless actions entirely with the keyboard.
+> _Quicksilver is a powerful interface for your Mac, letting you perform countless actions entirely with the keyboard._
 <br>
 <br>
 **[Download Quicksilver](https://qsapp.com/download.php)**
