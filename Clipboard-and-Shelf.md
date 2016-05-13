@@ -53,10 +53,10 @@ TODO: Right click shelf items to show a menu.
 ## Comparing Clipboard History, Storage and Shelf
 
 |  | History | Storage | Shelf |
-| --- | --- | --- | --- |
-| Window | Shared with Storage | Shared with History | Separate |
-| Max Items | Configurable in Preferences | Unlimited? | Unlimited |
-| Items Added | On top with every Cut or Copy | Anywhere | On top or above selected item with ⌘V |
-| Items Accessed | Number keys, Results list, mouse | Number keys, mouse | Results list, mouse |
-| Persistence | Survives system restarts but oldest items removed when full | Empties when Quicksilver restarts | Permanent until removed, survives restarts |
-| Right Click Menu | No | No | Yes |
+| ---: | --- | --- | --- |
+| **Window** | Shared with Storage | Shared with History | Separate |
+| **Max Items** | Configurable in Preferences | Unlimited? | Unlimited |
+| **Items Added** | On top with every Cut or Copy | Anywhere | On top or above selected item with ⌘V |
+| **Items Accessed** | Number keys, Results list, mouse | Number keys, mouse | Results list, mouse |
+| **Persistence** | Survives system restarts but oldest items removed when full | Empties when Quicksilver restarts | Permanent until removed, survives restarts |
+| **Right Click Menu** | No | No | Yes |
