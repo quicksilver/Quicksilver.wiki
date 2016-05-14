@@ -1,5 +1,5 @@
 
-# Manual
+# [[Manual|Home]]
 
 - [[How to Read This Manual|How-to-Read-This-Manual]]
 
