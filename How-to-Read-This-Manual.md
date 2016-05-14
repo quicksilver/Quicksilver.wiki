@@ -12,7 +12,7 @@ Each section includes general usage and configuration instructions, as well as t
 
 | Part | Topics | New Users | Experienced Users |
 | ---- | ------ | --------- | ----------------- |
-| Part I | Introduction, installation, basic usage | Read thoroughly | Skim |
-| Part II | Preferences and configuration | Skim, refer back to when needed | Read thoroughly |
-| Part III | Plugins grouped by categories | Read sections of interest. Look up unfamiliar things in Part I and II | Read sections of interest |
-| Part IV | Troubleshooting and extending | Read as needed | Read as needed |
+| I | Introduction, installation, basic usage | Read thoroughly | Skim |
+| II | Preferences and configuration | Skim, refer back to when needed | Read thoroughly |
+| III | Plugins grouped by categories | Read sections of interest. Look up unfamiliar things in Part I and II | Read sections of interest |
+| IV | Troubleshooting and extending | Read as needed | Read as needed |
