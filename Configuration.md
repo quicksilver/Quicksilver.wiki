@@ -38,7 +38,7 @@ The “Show icon in menu bar” preference puts an indicator in the top right pa
 
 The next section controls if and how Quicksilver checks its website automatically for updates both for updates to Quicksilver and for all installed plugins.  It can be configured to check on launch, daily, weekly or monthly. The Check Now button will, not surprisingly, check immediately for an update. 
 
-The three buttons at the bottom will rerun the installation setup described in the [[Installation|Installation]] section, Reset Quicksilver’s preferences, and completely Uninstall Quicksilver.
+The three buttons at the bottom will rerun the installation setup described in the [[Installation]] section, Reset Quicksilver’s preferences, and completely Uninstall Quicksilver.
 
 The Appearance Preferences control how Quicksilver looks. 
 
