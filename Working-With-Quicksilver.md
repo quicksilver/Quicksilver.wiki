@@ -4,7 +4,7 @@ When I want to do something on my Mac, my first reaction is to use Quicksilver. 
 
 First, I could open Mail, type `⌘N` to open a new message, type enough of Ashish to have her address appear in the To: field and then tab to the Subject and continue writing the message. I could instead open Contacts, search for Ashish’s card, and ⌃-click (or right-click) on the email address and choose Send Email. 
 
-This is how I do it using Quicksilver. I type `control-space, A, Return`. That’s it. 
+This is how I do it using Quicksilver. I type `control-space A Return`. That’s it. 
 
 Let’s walk through that. `control-space` at any time, in any application, activates Quicksilver bringing up the two pane window shown here. 
 
