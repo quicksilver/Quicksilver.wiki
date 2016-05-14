@@ -1,6 +1,6 @@
 # Mail
 
-Quicksilver has several common email actions (**Compose Email**, **Email to…**, **Email Item…**) that are described in detail in this section and also mentioned in [[Files and Folders|Files-and-Folders]] and [[Contacts|Contacts]]. They are defined in the Email Support plugin which is normally hidden but can be seen by ⌥-clicking on the All Plugins set in the Plugin preferences.
+Quicksilver has several common email actions (**Compose Email**, **Email to…**, **Email Item…**) that are described in detail in this section and also mentioned in [[Files and Folders|Files-and-Folders]] and [[Contacts]]. They are defined in the Email Support plugin which is normally hidden but can be seen by ⌥-clicking on the All Plugins set in the Plugin preferences.
 
 Quicksilver supports specific email applications via the Apple Mail Module, Gmail Module, Entourage 2004 Module and Mailsmith Module plugins. These plugins should all install the Email Support plugin if needed. If the email actions don’t appear in the action pane, check that they are enabled in the Actions preferences. If they aren’t listed at all or the Email handler described below doesn't appear in the Handlers Preferenece, install the Apple Mail Module plugin which will certainly install it.
 
