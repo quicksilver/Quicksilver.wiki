@@ -9,9 +9,12 @@
 
 [Full Quicksilver Wiki](http://qsapp.com/wiki) (outdated, but still useful)
 
-## I - Introduction
+## Preface
 
 - [[How to Read This Manual|How-to-Read-This-Manual]]
+
+## I - Introduction
+
 - [[Working with Quicksilver|Working with Quicksilver]]
 - [[Concepts and Terminology|Concepts-and-Terminology]]
 - [[Installation|Installation]]
