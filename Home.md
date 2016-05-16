@@ -7,26 +7,22 @@
 
 <br>
 
-[Full Quicksilver Wiki](http://qsapp.com/wiki) (outdated, but still useful)
+[Old Quicksilver Wiki](http://qsapp.com/wiki) (outdated, but still useful)
 
-## Preface
+## Introduction
 
-- [[How to Read This Manual|How-to-Read-This-Manual]]
-
-## I - Introduction
-
+- [[Installation]]
 - [[Working with Quicksilver|Working with Quicksilver]]
 - [[Concepts and Terminology|Concepts-and-Terminology]]
-- [[Installation]]
 - [[Invoking Quicksilver|Invoking-Quicksilver]]
 
-## II - Configuration
+## Configuration
 
 - [[Configuration]]
 - [[Triggers]]
 - [[Using the Mouse|Using-the-Mouse]]
 
-## III - Features
+## Features
 
 - [[Files and Folders|Files-and-Folders]]
 - [[Applications and Processes|Applications-and-Processes]]
@@ -43,7 +39,7 @@
 - [[System]]
 - [[Development]]
 
-## IV - Appendix
+## Appendix
 
 - [[FAQ]]
 - [[Troubleshooting]]
