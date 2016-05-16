@@ -12,7 +12,7 @@
 
 On first launch, Quicksilver will walk you through some configuration. You'll choose a HotKey that activates the Quicksilver command window, or just accept the default, `⌃-space`.
 
-By default Quicksilver shows no menu, Dock icon or other indication that it is running. Active Quicksilver using the HotKey `^-space` (if you accepted the default).
+By default Quicksilver shows no menu, Dock icon or other indication that it is running. Activate Quicksilver using the HotKey `^-space` (if you accepted the default).
 
 #### Uninstalling Quicksilver
 
