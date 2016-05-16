@@ -1,18 +1,17 @@
-
-Introduction
+**Introduction**
 
 - [[Working with Quicksilver]]
 - [[Concepts and Terminology|Concepts-and-Terminology]]
 - [[Installation]]
 - [[Invoking Quicksilver|Invoking-Quicksilver]]
 
-Configuration
+**Configuration**
 
 - [[Configuration]]
 - [[Triggers]]
 - [[Using the Mouse|Using-the-Mouse]]
 
-Features
+**Features**
 
 - [[Files and Folders|Files-and-Folders]]
 - [[Applications and Processes|Applications-and-Processes]]
@@ -29,7 +28,7 @@ Features
 - [[System]]
 - [[Development]]
 
-Appendix
+**Appendix**
 
 - [[FAQ]]
 - [[Troubleshooting]]
