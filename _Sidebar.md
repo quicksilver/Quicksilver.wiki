@@ -1,8 +1,8 @@
 **Introduction**
 
+- [[Installation]]
 - [[Working with Quicksilver]]
 - [[Concepts and Terminology|Concepts-and-Terminology]]
-- [[Installation]]
 - [[Invoking Quicksilver|Invoking-Quicksilver]]
 
 **Configuration**
