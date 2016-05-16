@@ -1,8 +1,4 @@
 
-# [[Manual|Home]]
-
-- [[How to Read This Manual|How-to-Read-This-Manual]]
-
 Introduction
 
 - [[Working with Quicksilver]]
