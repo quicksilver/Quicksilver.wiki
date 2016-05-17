@@ -9,6 +9,8 @@
 
 [Old Quicksilver Wiki](http://qsapp.com/wiki) (outdated, but still useful)
 
+[[How to Read This Manual|How-to-Read-This-Manual]]
+
 ## Introduction
 
 - [[Installation]]

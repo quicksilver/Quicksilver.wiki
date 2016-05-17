@@ -1,3 +1,7 @@
+**Manual**
+
+- [[How to Read This Manual|How-to-Read-This-Manual]]
+
 **Introduction**
 
 - [[Installation]]
