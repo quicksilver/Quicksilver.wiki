@@ -47,3 +47,4 @@
 - [[Troubleshooting]]
 - [[Extending Quicksilver|Extending-Quicksilver]]
 - [[Random Notes|Random-Notes]]
+- [[Manual Style Notes]]
