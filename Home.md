@@ -49,5 +49,6 @@
 - [[FAQ]]
 - [[Troubleshooting]]
 - [[Extending Quicksilver|Extending-Quicksilver]]
+- [Change Log](https://qsapp.com/changelog.php)
 - [[Random Notes|Random-Notes]]
 - [[Manual Style Notes]]
