@@ -9,7 +9,7 @@
 
 [Old Quicksilver Wiki](http://qsapp.com/wiki) (outdated, but still useful)
 
-![Quicksilver Interface](/quicksilver/Quicksilver/wiki/images/quicksilver_interface.png)
+[[/quicksilver/Quicksilver/wiki/images/quicksilver_interface.png|width=50%]]
 
 
 [[How to Read This Manual|How-to-Read-This-Manual]]
