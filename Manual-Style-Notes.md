@@ -17,10 +17,11 @@ The Features section covers all the plugins, in detail. Each section includes ge
 - Including details of how to avoid common problems. E.g., don't add a catalog source that scans to infinite depth because it will use a lot of memory and make QS slow.
 - Images of example commands should all be using the Bezel interface using the default colors. It's popular, built-in and smaller than Primer. Obviously use other interfaces if it's important for some feature/concept.
 - Actions should be in **bold**
-- Use `code` for input text and file names. TODO: keys too? I like the shadow it puts around them, but it's a pain
-- Use the unicode symbols for various keys. 
+- Use `code` for file names and command line tools.
+- Use `<kbd>` for input text, surrounding each key individually. E.g, <kbd>⌘</kbd><kbd>;</kbd>, <kbd>⌥</kbd><kbd>⌘</kbd><kbd>S</kbd>, <kbd>space</kbd>, <kbd>return</kbd>, and spelling out input strings  <kbd>D</kbd><kbd>e</kbd><kbd>s</kbd><kbd>k</kbd>
+- Use the unicode symbols for various keys (as they appear in menu shortcuts). 
 	- The order for modifiers should match what OS X does: ⌃⌥⇧⌘ 
-	- Use these for the arrow keys: →←↑↓ and ⌫ for delete and ⎋ for esc
+	- Use these for the arrow keys: <kbd>→</kbd>, <kbd>←</kbd>, <kbd>↑</kbd>, <kbd>↓</kbd> and <kbd>⌫</kbd> for delete and <kbd>⎋</kbd> for esc
 	- The Quicksilver preference pane has buttons on the bottom bar, use these for them: ↻ ⓘ
 - Use TODO to tag text to be changed/added.
 - The current text explains things in prose and the pdf used a lot of images. Changing procedures to lists is probably a good thing. TODO: how to add images to the wiki? What directory should they be in and how should the URL be structured?
