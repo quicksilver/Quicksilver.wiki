@@ -12,6 +12,8 @@ Combinations are achieved by holding down one or more modifier keys and typing a
 
 The Quicksilver application runs in the background. Typically there is no menu, dock icon, menu bar icon or other indication of Quicksilver on screen until it is **_activated_** with the hot key <kbd>⌃</kbd><kbd>space</kbd>, though there are preferences to change this. Preferences are available by typing <kbd>⌘</kbd><kbd>,</kbd> when Quicksilver is activated (this is the Mac standard shortcut for opening Preferences).
 
+![Command Window Terms](/quicksilver/Quicksilver/wiki/images/command_window_terms.png)
+
 Quicksilver commands are entered via two or three panes containing respectively an **_object_**, an **_action_** and if a third pane is needed, an **_argument_**. These are the terms used in this manual, but unfortunately other terms are used in some places in Quicksilver and in the forums and other articles. The Primer Interface labels the panes Subject, Action, and Object. Some forum posts use Subject, Verb, and Object; and others use Direct Object, Verb, and Indirect Object. This manual uses the terms in the diagram above. 
 
 When typing in one of the panes, Quicksilver determines what items **_match_** and puts the top choice in the pane and additional, lower ranked matching items are shown in the **_results list_**. This happens for each pane so the results list will contain objects, actions, or arguments depending on which pane is selected.  The results list above is showing the possible arguments that match the entered text <kbd>Q</kbd><kbd>u</kbd><kbd>i</kbd>. The term **_item_** is used for something appearing in the results list, regardless of whether they are objects, actions or arguments.
