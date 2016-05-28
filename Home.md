@@ -16,8 +16,9 @@
 
 ## Introduction
 
+- [[Why Quicksilver]]
 - [[Installation]]
-- [[Working with Quicksilver|Working with Quicksilver]]
+- [[Working with Quicksilver]]
 - [[Concepts and Terminology|Concepts-and-Terminology]]
 - [[Invoking Quicksilver|Invoking-Quicksilver]]
 

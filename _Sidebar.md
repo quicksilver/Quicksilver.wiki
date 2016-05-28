@@ -4,6 +4,7 @@
 
 **Introduction**
 
+- [[Why Quicksilver]]
 - [[Installation]]
 - [[Working with Quicksilver]]
 - [[Concepts and Terminology|Concepts-and-Terminology]]
