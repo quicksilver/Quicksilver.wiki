@@ -2,8 +2,8 @@
 
 ## Requirements
 
-* OS X 10.6+ with an Intel processor.
-* Previous versions are available for older versions of OS X and PPC hardware.
+* The latest version runs on OS X 10.9+
+* Previous versions are available for older versions of OS X, including for PPC hardware.
 
 ## Installing Quicksilver
 
