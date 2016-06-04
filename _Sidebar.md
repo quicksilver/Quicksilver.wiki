@@ -7,19 +7,19 @@
 - [[Why Quicksilver]]
 - [[Installation]]
 - [[Working with Quicksilver]]
-- [[Concepts and Terminology|Concepts-and-Terminology]]
-- [[Invoking Quicksilver|Invoking-Quicksilver]]
+- [[Concepts and Terminology]]
+- [[Invoking Quicksilver]]
 
 **Configuration**
 
 - [[Configuration]]
 - [[Triggers]]
-- [[Using the Mouse|Using-the-Mouse]]
+- [[Using the Mouse]]
 
 **Features**
 
-- [[Files and Folders|Files-and-Folders]]
-- [[Applications and Processes|Applications-and-Processes]]
+- [[Files and Folders]]
+- [[Applications and Processes]]
 - [[iTunes]]
 - [[Contacts]]
 - [[Mail]]
@@ -27,8 +27,8 @@
 - [[Calendar]]
 - [[Web]]
 - [[Text]]
-- [[Clipboard and Shelf|Clipboard-and-Shelf]]
-- [[Note Taking Applications|Note-Taking-Applications]]
+- [[Clipboard and Shelf]]
+- [[Note Taking Applications]]
 - [[Images]]
 - [[System]]
 - [[Development]]
@@ -37,7 +37,7 @@
 
 - [[FAQ]]
 - [[Troubleshooting]]
-- [[Extending Quicksilver|Extending-Quicksilver]]
+- [[Extending Quicksilver]]
 - [Change Log](https://qsapp.com/changelog.php)
-- [[Random Notes|Random-Notes]]
+- [[Random Notes]]
 - [[Manual Style Notes]]

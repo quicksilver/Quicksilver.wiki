@@ -4,6 +4,6 @@
 
 [Old Manual](https://qsapp.com/docs/Quicksilver.pdf) (outdate but useful)
 
-[[New Manual | ManualTOC]] (a work in progress to bring the old manual up to date)
+[[New Manual | Home]] (a work in progress to bring the old manual up to date)
 
 [Full Quicksilver Wiki](http://qsapp.com/wiki)

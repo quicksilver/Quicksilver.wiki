@@ -15,7 +15,7 @@ With some applications, bringing them up in the first pane and typing → shows 
 
 The **Open** action works on Dashboard widgets as well. To add widgets to the catalog add a custom catalog source for /Library/Widgets/ and another for ~/Library/Widgets/. Using the **Open** action on one (or more with the comma trick) will activate the Dashboard and open the widget. Use this for widgets that aren’t important enough to have open on the Dashboard all the time. Put the two catalog sources in a group called Widgets and use the **Show Contents** action on it to search just widgets. Create a trigger for this or  to open a specific widget to make this easier.
 
-Since applications are really just files on this disk (actually a special type of folder called a package), all the [[file and folder|Files-and-Folders]] actions described above work on applications. To find out which folder an application is in or to make it appear in a Finder window (for example to use Show Package Contents) use the **Reveal** action.
+Since applications are really just files on this disk (actually a special type of folder called a package), all the [[file and folder]] actions described above work on applications. To find out which folder an application is in or to make it appear in a Finder window (for example to use Show Package Contents) use the **Reveal** action.
 
 A file action that’s probably more useful for applications is **Open at Login**. Use this to set some program (like an IM client) to open automatically at login time without having to open the Accounts Systems Preference pane and navigate to the Login Items tab there. The **Do Not Open at Login** action removes an application from the list.
 
