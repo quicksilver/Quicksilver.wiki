@@ -20,7 +20,7 @@ The Features section covers all the plugins, in detail. Each section includes ge
 - Use `code` for file names and command line tools.
 - Use `<kbd>` for input text, surrounding each key individually. E.g, <kbd>⌘</kbd><kbd>;</kbd>, <kbd>⌥</kbd><kbd>⌘</kbd><kbd>S</kbd>, <kbd>space</kbd>, <kbd>return</kbd>, and spelling out input strings  <kbd>D</kbd><kbd>e</kbd><kbd>s</kbd><kbd>k</kbd>
 - Use the unicode symbols for various keys (as they appear in menu shortcuts). 
-	- The order for modifiers should match what OS X does: ⌃⌥⇧⌘ 
+	- The order for modifiers should match what OS X does: <kbd>⌃</kbd><kbd>⌥</kbd><kbd>⇧</kbd><kbd>⌘</kbd> 
 	- Use these for the arrow keys: <kbd>→</kbd>, <kbd>←</kbd>, <kbd>↑</kbd>, <kbd>↓</kbd> and <kbd>⌫</kbd> for delete and <kbd>⎋</kbd> for esc
 	- The Quicksilver preference pane has buttons on the bottom bar, use these for them: ↻ ⓘ
 - Use TODO to tag text to be changed/added.

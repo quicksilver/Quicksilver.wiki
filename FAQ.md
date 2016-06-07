@@ -26,11 +26,11 @@ Yes, unfortunately this is a problem in B51.
 
 A few plugin are destabilizing. In particular the Developer Module and Running Applications plugins.  Try disabling them and see if things improve. TODO: Otherwise, check the log in Console.app to see if there is some log message hinting at what might have gone wrong. 
 
-If Quicksilver crashes at startup, see if you have a ~/Library/Application Support/Quicksilver/Shelves/ folder. Quit  Quicksilver, move it out of the way and start Quicksilver again. Sometimes the shelf gets corrupted.
+If Quicksilver crashes at startup, see if you have a `~/Library/Application Support/Quicksilver/Shelves/` folder. Quit  Quicksilver, move it out of the way and start Quicksilver again. Sometimes the shelf gets corrupted.
 
 ## Quicksilver won’t install any plugins and hangs when trying
 
-This is usually a permissions problem and kGTD has been known to cause problems. Check that your user account (and not root) owns ~/Library/Application Support/Quicksilver/ and the PlugIns folder beneath it. You can check and change this if needed by doing Get Info in the Finder and looking in the Ownership & Permission section. After making sure the folder exists and you own it and have permissions to write to it, restart Quicksilver. 
+This is usually a permissions problem and kGTD has been known to cause problems. Check that your user account (and not root) owns `~/Library/Application Support/Quicksilver/` and the PlugIns folder beneath it. You can check and change this if needed by doing Get Info in the Finder and looking in the Ownership & Permission section. After making sure the folder exists and you own it and have permissions to write to it, restart Quicksilver. 
 
 The other cause is if you’re running Little Snitch which is a reverse firewall and prevents Quicksilver from contacting the server where the plugins are. TODO: I’m not sure if Little Snitch can be configured to to allow Quicksilver to work or if you have to disable it.
 
@@ -44,18 +44,18 @@ Make sure you have the appropriate plugin(s) installed.  If it’s an action you
 
 ## The Quicksilver .dmg doesn’t mount
 
-If you downloaded it with Safari, look to see if the downloaded file’s name ends with .bz2. Rename the file in the Finder, removing the .bz2 and then try opening the file.
+If you downloaded it with Safari, look to see if the downloaded file’s name ends with `.bz2`. Rename the file in the Finder, removing the `.bz2` and then try opening the file.
 
 ## The third pane is empty
 
-If the TextMate Ranker is installed, uninstall it and restart Quicksilver.  It’s known to break selecting items in the third pane, e.g., when using the Open With… or Email to… actions.  If you’re trying to get contacts, make sure the correct plugin is installed (e.g., Contacts) and check that they are enabled in the catalog (can you get to them in the first pane?).
+If the TextMate Ranker is installed, uninstall it and restart Quicksilver.  It’s known to break selecting items in the third pane, e.g., when using the **Open With…** or **Email to…** actions.  If you’re trying to get contacts, make sure the correct plugin is installed (e.g., Contacts) and check that they are enabled in the catalog (can you get to them in the first pane?).
 
 ## Triggers don’t save
 
 TODO: There are usually 3 things that come up with triggers that don't save.
 
-1. So-called dynamic triggers don't save.  That is the something like Mail (Get New Mail) won't save because the Get New action come from QS inspecting Mail.app (it's not listed in the actions prefs).  Or a trigger using the Menu Bar Items... action with the third pane filled in, won't save.
-2. Triggers are saved in ~/Library/Application Support/Quicksilver/Triggers.plist if the permissions of that file or directory don't allow you to write, then no trigger will be saved.  There have also been reports of this file becoming corrupted.
+1. So-called dynamic triggers don't save.  That is the something like Mail (**Get New Mail**) won't save because the **Get New** action come from QS inspecting Mail.app (it's not listed in the actions prefs).  Or a trigger using the *Menu Bar Items...* action with the third pane filled in, won't save.
+2. Triggers are saved in `~/Library/Application Support/Quicksilver/Triggers.plist` if the permissions of that file or directory don't allow you to write, then no trigger will be saved.  There have also been reports of this file becoming corrupted.
 3. If you have triggers using actions from some plugin and then uninstall that plugin, the triggers remain and QS can be confused. Sometimes a particular trigger doesn't display, sometimes only one of many triggers appears in the prefs. To fix, reinstall the needed plugins, delete the related triggers, then remove the plugin.
 
 ## Leopard Specific Things
