@@ -6,7 +6,7 @@ OS X uses the term activate to mean switching to an application (starting it if 
 
 ## Selecting Items
 
-With Quicksilver activated and the first pane selected, type some characters and an object will appear. To bring up a Contacts entry for Abraham Lincoln (doesn't everyone have him in their Address Book?), type <kbd>abraham</kbd>, <kbd>abrah</kbd>, <kbd>ab</kbd>, or maybe just <kbd>al</kbd> to select it. The trick is to keep typing the name of item until it appears in the first pane (and at the top of the results list).
+With Quicksilver activated and the first pane selected, type some characters and an object will appear. To bring up a Contacts entry for Abraham Lincoln (doesn't everyone have him in their Address Book?), type <kbd>a</kbd><kbd>b</kbd><kbd>r</kbd><kbd>a</kbd><kbd>h</kbd><kbd>a</kbd><kbd>m</kbd>, <kbd>a</kbd><kbd>b</kbd><kbd>r</kbd><kbd>a</kbd><kbd>h</kbd>, <kbd>a</kbd><kbd>b</kbd>, or maybe just <kbd>a</kbd><kbd>l</kbd> to select it. The trick is to keep typing the name of item until it appears in the first pane (and at the top of the results list).
 
 If it doesn't quite make to the top of the results list, scroll through the list and find the item and click it to select it. This can happen if there are several objects with the same name, for example a Contacts entry for Abraham Lincoln and a Finder folder named the same thing.
 
