@@ -10,7 +10,7 @@ The iTunes Module plugin installs:
 
 ## Browsing
 
-Activate Quicksilver and select iTunes in the first pane; iTunes does not have to be running. Typing → will show a new results list of several ways to browse the iTunes library:
+Activate Quicksilver and select iTunes in the first pane; iTunes does not have to be running. Typing <kbd>→</kbd> will show a new results list of several ways to browse the iTunes library:
 
 - Recent Tracks
 - Show Playing Track
@@ -24,13 +24,13 @@ Activate Quicksilver and select iTunes in the first pane; iTunes does not have t
 
 If the iTunes Playlists catalog source is enabled, all of these items are also in the global catalog, i.e., available in the first pane after activating Quicksilver. However, specific songs, albums, artists are never in the global catalog, only these grouping objects are. This keeps the catalog at a reasonable size. Quicksilver startup might be slow if there’s a large iTunes library. If this is the case, consider disabling the iTunes Playlists catalog source.
 
-Most of these have a > on the right side of the results list. Typing → moves into them showing  the selected artist, album, etc. If the Show Artwork option is checked in Quicksilver’s iTunes Preference pane then Quicksilver will look in the song file for album art and display it in the command window. The default action is **Play**.
+Most of these have a > on the right side of the results list. Typing <kbd>→</kbd> moves into them showing  the selected artist, album, etc. If the Show Artwork option is checked in Quicksilver’s iTunes Preference pane then Quicksilver will look in the song file for album art and display it in the command window. The default action is **Play**.
 
 To search quickly for a track, create a trigger for Music Library **(Show Contents**). Similar triggers for Browse Artists or Browse Albums are also useful. See below for the pre-installed triggers for these functions.
 
-As shown on the left, individual tracks don’t have a > symbol to the right in the results list, however typing → still works. On the right, the new results list shows the metadata values found in the track file (in this case genre: Rock; Artist: Rusted Root; Composer: Michael Glabicki; Album: Remember) and allows browsing through the whole library matching the selection. Select Rusted Root and type → to see a results list of all albums by them including an All Albums proxy object. Select an album and type → to see a list of songs in it. Genres open to artists, artists and composers open to albums, and albums open to tracks.
+As shown on the left, individual tracks don’t have a > symbol to the right in the results list, however typing <kbd>→</kbd> still works. On the right, the new results list shows the metadata values found in the track file (in this case genre: Rock; Artist: Rusted Root; Composer: Michael Glabicki; Album: Remember) and allows browsing through the whole library matching the selection. Select Rusted Root and type <kbd>→</kbd> to see a results list of all albums by them including an All Albums proxy object. Select an album and type <kbd>→</kbd> to see a list of songs in it. Genres open to artists, artists and composers open to albums, and albums open to tracks.
 
-Here’s a place where proxy objects shine. There is a proxy object called Track Now Playing; selecting it and typing → while iTunes is playing a song shows the track playing. So the generic proxy is replaced with the actual track object. Type → again to browse by genre, artist, album, etc. Create a trigger for Track Now Playing (**Show Contents**) to have quick access to all songs by the current artist or on the same album, etc. There are also proxy objects for Album Now Playing, Artist Now Playing and (the differently named) Current Playlist. 
+Here’s a place where proxy objects shine. There is a proxy object called Track Now Playing; selecting it and typing <kbd>→</kbd> while iTunes is playing a song shows the track playing. So the generic proxy is replaced with the actual track object. Type <kbd>→</kbd> again to browse by genre, artist, album, etc. Create a trigger for Track Now Playing (**Show Contents**) to have quick access to all songs by the current artist or on the same album, etc. There are also proxy objects for Album Now Playing, Artist Now Playing and (the differently named) Current Playlist. 
 
 There are two other iTunes proxy objects and they work with things selected in the iTunes application itself. Current iTunes Selection represents the selected track and Selected Playlist represents the selected playlist.
 

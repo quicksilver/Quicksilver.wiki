@@ -12,17 +12,17 @@ Applications and system processes often write useful debugging information to lo
 
 
 
-Task viewer (⌘K) - gear menu invisible in Cube
+Task viewer (<kbd>⌘</kbd><kbd>K</kbd>) - gear menu invisible in Cube
 
 where's the verbose debugging info you're seeing? you hold down option while starting up and it starts spitting out lots of info to console
 
 Some things (oddly) require being administrator to work correctly
 
-For Crashes, look in Console to find path to crash log, usually it is ~/Library/Logs/CrashReporter/Quicksilver.crash.log
+For Crashes, look in Console to find path to crash log, usually it is `~/Library/Logs/CrashReporter/Quicksilver.crash.log`
 
-Find what catalog source is finding and item with Show Source in Catalog. e.g., to find what’s scanning an external drive.
+Find what catalog source is finding and item with **Show Source in Catalog**. e.g., to find what’s scanning an external drive.
 
-The following files and folders should be owned by you and be readable and writable by you. You can check this by using the Finder’s Get Info command or opening Terminal.app and using the command line ls -ld file.
+The following files and folders should be owned by you and be readable and writable by you. You can check this by using the Finder’s Get Info command or opening Terminal.app and using the command line `ls -ld file`.
 
     drwxr-xr-x	~/Library/Application Support/Quicksilver/
     -rw-------	~/Library/Preferences/com.blacktree.Quicksilver.plist
@@ -33,7 +33,7 @@ The following files and folders should be owned by you and be readable and writa
 
 Little Snitch prevents showing of plugin list 
 
-kGTD might screw up the permissions of ~/Library/Application Support/Quicksilver/
+kGTD might screw up the permissions of `~/Library/Application Support/Quicksilver/`
 
 Stoplight prevents Quicksilver from starting
 
