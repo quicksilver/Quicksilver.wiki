@@ -42,7 +42,7 @@ The iTunes **Play** and various Party Shuffle actions are probably the most comm
 
 The iTunes Plugin also installs scripts to control iTunes. These are found in the catalog under Modules, iTunes, Control Scripts. The scripts do things like play, pause, next song, mute, rate the track etc. To use them, select a script in the first pane and choose the **Run** action in the second.
 
-Triggers for controlling iTunes are so popular that Quicksilver installs them by default in an iTunes triggers set. By default they are not assigned to HotKeys but it’s easy to do so. Shown here are the keys I’ve chosen. With these Triggers I can control iTunes without changing from whatever I’m doing. 
+Triggers for controlling iTunes are so popular that Quicksilver installs them by default in an iTunes triggers set. By default they are not assigned to shortcuts but it’s easy to do so. Shown here are the keys I’ve chosen. With these Triggers I can control iTunes without changing from whatever I’m doing. 
 
 ## Preferences
 
@@ -60,4 +60,4 @@ The Group Compilations option creates a Compilations object to collect those son
 
 The Fast Browser Play option chooses albums, genres, etc. using a faster but less accurate algorithm. It may add tracks with similar names. 
 
-Monitor Recent Tracks and Display Track Notifications pops up a small window when the playing song changes that shows the name, artist and album playing. I keep iTunes hidden and use the notifications to see the titles of songs as they change. To use Growl for notifications, install the Growl plugin and select it in the Handlers Preferences pane. For a more manual approach one of the triggers the iTunes plugin installs is Show Playing Track. Select a HotKey for it and use it to see a notification on demand. Display Track Notifications must be enabled for Show Playing Track to work.
+Monitor Recent Tracks and Display Track Notifications pops up a small window when the playing song changes that shows the name, artist and album playing. I keep iTunes hidden and use the notifications to see the titles of songs as they change. To use Growl for notifications, install the Growl plugin and select it in the Handlers Preferences pane. For a more manual approach one of the triggers the iTunes plugin installs is Show Playing Track. Select a shortcut for it and use it to see a notification on demand. Display Track Notifications must be enabled for Show Playing Track to work.

@@ -47,7 +47,7 @@ While there are other actions available I can’t imagine wanting to use anythin
 
 ## Extra Scripts
 
-The Extra Scripts plugin is really just a catch-all of various scripts, but most have to do with controlling the computer so they are described here. Depending on the script you’ll use these with the Run action for applescripts or one of the **Run** actions from the Terminal module, The default action should be correct. If you use these often, they all make good candidates for triggers. For some of them like Shut Down, if you make a HotKey trigger for them, you might want to set a Delay on the trigger so you can’t accidentally type it.
+The Extra Scripts plugin is really just a catch-all of various scripts, but most have to do with controlling the computer so they are described here. Depending on the script you’ll use these with the Run action for applescripts or one of the **Run** actions from the Terminal module, The default action should be correct. If you use these often, they all make good candidates for triggers. For some of them like Shut Down, if you make a keyboard trigger for them, you might want to set a Delay on the trigger so you can’t accidentally type it.
 
 - System
 	- Sleep - same as <kbd>⌥</kbd><kbd>⌘</kbd><kbd>⏏</kbd>

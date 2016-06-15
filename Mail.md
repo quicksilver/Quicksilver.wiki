@@ -30,7 +30,7 @@ Even though there is no > next to the mailboxes, typing <kbd>→</kbd> will move
 
 The Apple Mail Module plugin installs three actions for messages: **Open**, **Delete**, and **Move to Mailbox...**. **Open** shows the message in a it's own window, **Delete** moves the message to Mail's Trash and **Move to Mailbox…** takes an argument in the third pane to specify the destination mailbox. For a mailbox object, the only Mail action available is **Open**. 
 
-Using the **Open** action on Mail.app will open the last mailbox that was open. To easily get to the Inbox, create a trigger, in the first pane select Mail and then type <kbd>→</kbd> to select the Inbox, then choose *Open* as the action and bind this to a HotKey. I have <kbd>⌃</kbd><kbd>⌘</kbd><kbd>I</kbd> set to this to open my inbox.
+Using the **Open** action on Mail.app will open the last mailbox that was open. To easily get to the Inbox, create a trigger, in the first pane select Mail and then type <kbd>→</kbd> to select the Inbox, then choose *Open* as the action and bind this to a shortcut. I have <kbd>⌃</kbd><kbd>⌘</kbd><kbd>I</kbd> set to this to open my inbox.
 
 There are two actions that are only available if Mail.app is in the object pane. One is **Get New Mail** which will get new mail in all accounts. If Mail is not running it will be started. If it is hidden it will still get new mail, but Mail will remain hidden. If there is no new mail, Mail will beep, even if hidden. The other action available on Mail.app is **Open New Mail**. It doesn't get new mail but if there are unread messages it will open a new window to show the message. If there is no new mail it will just beep. As of B51 triggers using these actions can't be saved.
 
