@@ -6,7 +6,7 @@ These are the modifier key abbreviations used:
 - <kbd>⌘</kbd>	Command
 - <kbd>⌥</kbd>	Option
 - <kbd>⌃</kbd>	Control
-- <kbd>⇧</kbd>	Shift. 
+- <kbd>⇧</kbd>	Shift
 
 Combinations are achieved by holding down one or more modifier keys and typing another key such as a letter, number or punctuation character. E.g., <kbd>⌘</kbd><kbd>;</kbd>, <kbd>⌥</kbd><kbd>⌘</kbd><kbd>S</kbd>, etc. The arrow keys are shown as: <kbd>→</kbd>, <kbd>←</kbd>, <kbd>↑</kbd>, and <kbd>↓</kbd>.
 
