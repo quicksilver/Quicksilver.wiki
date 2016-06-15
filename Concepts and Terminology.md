@@ -34,9 +34,9 @@ Some actions have a complementary action that reverse the object and argument or
 
 Notice the names of the actions are slightly different (**To** vs **Item**). Many (but not all) action names hint at the type of argument they take. **Email To….** wants an address to follow. **Email Item…** wants some kind of item to send (text or a file). These email actions are similarly named and many people don't notice they are two different actions. In other cases actions are so differently named people might not notice they are related. For example, to perform a web search on a site like Google the commands are: 
 
-    site, Search For…, query
+> site, Search For…, query
 
-    query, Find With…, site
+> query, Find With…, site
 
 There are also unfortunately some actions like **Make New…** which have no complement and don’t hint at what their argument type is. Explaining these actions is one of the reasons this manual exists.
 
