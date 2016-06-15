@@ -20,6 +20,8 @@ That’s not to say Quicksilver can’t use and manipulate these things. Once a 
 
 A mouse or trackpad can be used to navigate the results list, but Quicksilver can do virtually anything from the keyboard. The <kbd>↓</kbd> and <kbd>↑</kbd> keys will move the selection in the results list down and up one item. For touch typists, the keystrokes <kbd>⌃</kbd><kbd>N</kbd> (next) and <kbd>⌃</kbd><kbd>P</kbd> (previous) will do the same thing and <kbd>⌃</kbd><kbd>V</kbd> and <kbd>⌥</kbd><kbd>V</kbd> will scroll the results list down or up one whole screen.
 
+For Vim users, <kbd>⌃</kbd><kbd>H</kbd>, <kbd>⌃</kbd><kbd>J</kbd>, <kbd>⌃</kbd><kbd>K</kbd>, and <kbd>⌃</kbd><kbd>L</kbd> can also be used in place of the arrow keys.
+
 By default Quicksilver shows the results list after a short delay. This behavior can be changed to Immediately or Never in the Command Preferences under “Show other matches”. There is also a choice to configure the spacebar to behave like <kbd>↑</kbd> or <kbd>→</kbd>.
 
 ## Dealing with Typos
