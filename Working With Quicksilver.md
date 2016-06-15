@@ -1,6 +1,6 @@
 # Introduction
 
-When I want to do something on my Mac, my first reaction is to use Quicksilver. Whether I want to send an email, search for something on the web, open a bookmark, file, or an application, revisit a web page I looked at yesterday, pause iTunes, find a song, or virtually anything else, I type control-space and activate Quicksilver to do it. That makes Quicksilver very powerful, but also a little difficult to explain. I’ll use an example of sending email to my friend Ashish.
+When I want to do something on my Mac, my first reaction is to use Quicksilver. Whether I want to send an email, search for something on the web, open a bookmark, file, or an application, revisit a web page I looked at yesterday, pause iTunes, find a song, or virtually anything else, I type <kbd>⌃</kbd><kbd>space</kbd> and activate Quicksilver to do it. That makes Quicksilver very powerful, but also a little difficult to explain. I’ll use an example of sending email to my friend Ashish.
 
 First, I could open Mail, type <kbd>⌘</kbd><kbd>N</kbd> to open a new message, type enough of Ashish to have her address appear in the To: field and then <kbd>tab</kbd> to the Subject and continue writing the message. I could instead open Contacts, search for Ashish’s card, and <kbd>⌃</kbd>-click (or right-click) on the email address and choose Send Email. 
 
