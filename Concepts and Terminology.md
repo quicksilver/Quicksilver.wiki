@@ -10,7 +10,7 @@ These are the modifier key abbreviations used:
 
 Combinations are achieved by holding down one or more modifier keys and typing another key such as a letter, number or punctuation character. E.g., <kbd>⌘</kbd><kbd>;</kbd>, <kbd>⌥</kbd><kbd>⌘</kbd><kbd>S</kbd>, etc. The arrow keys are shown as: <kbd>→</kbd>, <kbd>←</kbd>, <kbd>↑</kbd>, and <kbd>↓</kbd>.
 
-The Quicksilver application runs in the background. Typically there is no menu, dock icon, menu bar icon or other indication of Quicksilver on screen until it is **_activated_** with the hot key <kbd>⌃</kbd><kbd>space</kbd>, though there are preferences to change this. Preferences are available by typing <kbd>⌘</kbd><kbd>,</kbd> when Quicksilver is activated (this is the Mac standard shortcut for opening Preferences).
+The Quicksilver application runs in the background. Typically there is no menu, dock icon, menu bar icon or other indication of Quicksilver on screen until it is **_activated_** with the shortcut <kbd>⌃</kbd><kbd>space</kbd>, though there are preferences to change this. Preferences are available by typing <kbd>⌘</kbd><kbd>,</kbd> when Quicksilver is activated (this is the Mac standard shortcut for opening Preferences).
 
 ![Command Window Terms](/quicksilver/Quicksilver/wiki/images/command_window_terms.png)
 
