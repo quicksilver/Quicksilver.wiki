@@ -13,7 +13,7 @@
 
 On first launch, Quicksilver presents some setup options (it can be rerun later with the Run Setup button in the Application Preferences). Choose a shortcut that activates the Quicksilver command window, or just accept the default, <kbd>⌃</kbd><kbd>space</kbd>.  Quicksilver scans your computer for applications to recommend plugins to install. If the Contacts plugin is installed, the system will ask if you want to give Quicksilver access to your Contacts, click OK.
 
-By default Quicksilver shows no menu, Dock icon or other indication that it is running. Activate Quicksilver using the shortcut <kbd>⌃</kbd><kbd>space</kbd> (if you accepted the default).
+Initially, Quicksilver shows no windows when it is running. Activate Quicksilver using the shortcut <kbd>⌃</kbd><kbd>space</kbd> (if you accepted the default).
 
 When Quicksilver starts it contacts qs0.qsapp.com to check for new versions. A security program like Little Snitch that monitors outgoing network connections might warn about this. It’s perfectly normal and benign.
 
