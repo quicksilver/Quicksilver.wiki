@@ -69,9 +69,11 @@ TODO: holding down <kbd>tab</kbd> in first pane will execute the command. Holdin
 
 A non-obvious feature is known as the **_comma trick_**. The <kbd>,</kbd> key allows multiple items to be selected in first or third pane and then a single action can operate on all of them with one command. This can move several files to the same place or address an email to multiple people.
 
-Activate Quicksilver, select an item, type <kbd>,</kbd> and then select another item. A collection of smaller icons accumulate at the bottom or left of the object pane depending on the interface used (the menu interface does not support the comma trick). Any number of items can be selected, after which <kbd>tab</kbd> to the action pane and continue as normal. The <kbd>⌫</kbd> key will remove the last item collected (i.e., the last small icon).
+Activate Quicksilver, select an item, type <kbd>,</kbd> and then select another item. A collection of smaller icons accumulate at the bottom or left of the object pane depending on the interface used (the menu interface does not support the comma trick). Any number of items can be selected, after which <kbd>tab</kbd> to the action pane and continue as normal.
 
 Another way to select multiple items is with <kbd>⌘</kbd><kbd>A</kbd>. It will select all the items in the results list as if the comma trick had been used individually for all of them. If the results list is long this can take a long time. It’s most useful to operate on all the items in a small folder (e.g., deleting, moving, or tagging them all).
+
+Collections can be browsed using <kbd>⌃</kbd><kbd>[</kbd> and <kbd>⌃</kbd><kbd>]</kbd>. The currently selected object can be removed from the collection with the <kbd>⌫</kbd> key.
 
 ## Filtering the Results List
 
