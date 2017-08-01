@@ -5,9 +5,6 @@
 <br>
 [Download Quicksilver](https://qsapp.com/download.php)
 <br>
-
-[Old Quicksilver Wiki](http://qsapp.com/wiki) (outdated, but still useful)
-
 ![Quicksilver Interface](/quicksilver/Quicksilver/wiki/images/quicksilver_interface.png)
 
 
