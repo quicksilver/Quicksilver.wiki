@@ -3,8 +3,7 @@
 > _Quicksilver is a powerful interface for your Mac, letting you perform countless actions entirely with the keyboard._
 <br>
 <br>
-**[Download Quicksilver](https://qsapp.com/download.php)**
-
+[Download Quicksilver](https://qsapp.com/download.php)
 <br>
 
 [Old Quicksilver Wiki](http://qsapp.com/wiki) (outdated, but still useful)
