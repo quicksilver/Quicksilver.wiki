@@ -68,10 +68,24 @@ Selecting “Show children split view” will split the results list vertically 
 
 “Show other matches” controls if the results list appears after you type into the command window immediately, after a short delay or not until you type <kbd>↓</kbd>. By virtue of Quicksilver’s matching algorithm, the spacebar isn’t particularly useful in the command window. The “Spacebar behavior” preference lets you reclaim that key to make Quicksilver a little faster to use. You can configure it to:
 
+- Normal - literally type a space and include it in the search term
 - Select Next Result - select the next result in the results list, like typing <kbd>↓</kbd>
 - Jump to Argument List - change to the third pane
-- Switch to text mode - change the current pane to text mode entry, like typing <kbd>.</kbd> or <kbd>‘</kbd>
+- Switch to Text Mode - change the current pane to text mode entry, like typing <kbd>.</kbd> or <kbd>‘</kbd>
 - Show Item’s Contents - goes into the item, like typing <kbd>→</kbd> or <kbd>/</kbd>
+- Quick Look - Show the selected file(s) using Quick Look
+- Smart (default) - Select one of the above behaviors automatically based on context
+
+The smart spacebar tries to be the best of all worlds and do what you probably want in any given situation. This is how it decides what to do:
+
+- If in the second pane, select the first action that takes an argument in the third pane.
+- If user is holding Shift, go to the parent (same as left arrow).
+- If the object has children, show them (same as right arrow) unless it’s a text file.
+- Jump to the third pane if the current action requires it. This is very useful for web searches.
+- Quick Look if the object supports it.
+- Switch to text mode.
+
+Plug-ins can override the above where it makes sense. For example, iTunes tracks have children (genre, artist, and album). According to the above rules, spacebar would act like right arrow and show them, but the iTunes plug-in tells the smart spacebar to use Quick Look instead.
 
 “Switch to text mode if no match is found” will allow you to save typing <kbd>.</kbd> or <kbd>‘</kbd> to enter text mode in a pane. “Reset search after” lets you configure how much of a pause in typing into the command will start a new search as opposed to appending to the existing search.
 
